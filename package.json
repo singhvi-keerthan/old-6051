@@ -40,6 +40,7 @@
   },
   "scripts": {
     "build": "vite build",
+    "start": "bun server.js",
     "cf-typegen": "wrangler types",
     "check": "tsgo && vite build && wrangler deploy --dry-run",
     "deploy": "wrangler deploy",

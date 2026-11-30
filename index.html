@@ -1,102 +1,26 @@
 <!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-		<!-- Retired site: moved to https://keerthansinghvi.in/
-		     Static fallback only. The 301 is issued by the worker (src/api/index.ts).
-		     noindex + immediate redirect are kept for when this HTML is served. -->
-		<meta name="robots" content="noindex" />
-		<script>
-			// Immediate redirect, preserving path (/about) and query string.
-			(function () {
-				var p = window.location.pathname.replace(/\/+$/, '');
-				var path = p === '/about' ? '/about' : '/';
-				window.location.replace('https://keerthansinghvi.in' + path + window.location.search + window.location.hash);
-			})();
-		</script>
-		<noscript><meta http-equiv="refresh" content="0; url=https://keerthansinghvi.in/" /></noscript>
-
-		<!-- Primary SEO -->
-		<title>Keerthan Singhvi — Operator, Builder, Founder's Office</title>
-		<meta name="description" content="Portfolio of Keerthan Singhvi — strategy, GTM, and product operator based in Bangalore. Chaos-to-clarity specialist. Ask Alfred anything." />
-		<meta name="author" content="Keerthan Singhvi" />
-		<link rel="canonical" href="https://keerthansinghvi.in/" />
-
-		<!-- Open Graph (LinkedIn, Slack, iMessage, etc.) -->
-		<meta property="og:type" content="website" />
-		<meta property="og:url" content="https://keerthansinghvi.in/" />
-		<meta property="og:title" content="Keerthan Singhvi — Operator, Builder, Founder's Office" />
-		<meta property="og:description" content="Strategy, GTM, and product operator based in Bangalore. Chaos-to-clarity specialist. Ask Alfred anything." />
-		<meta property="og:image" content="https://keerthansinghvi.in/opengraph-image.jpg" />
-		<meta property="og:image:width" content="1200" />
-		<meta property="og:image:height" content="630" />
-		<meta property="og:image:type" content="image/png" />
-		<meta property="og:site_name" content="Keerthan Singhvi" />
-
-		<!-- Twitter Card -->
-		<meta name="twitter:card" content="summary_large_image" />
-		<meta name="twitter:site" content="@keerthansinghvi" />
-		<meta name="twitter:title" content="Keerthan Singhvi — Operator, Builder, Founder's Office" />
-		<meta name="twitter:description" content="Strategy, GTM, and product operator. Chaos-to-clarity specialist. Ask Alfred anything." />
-		<meta name="twitter:image" content="https://keerthansinghvi.in/opengraph-image.jpg" />
-
-		<!-- Favicon -->
-		<link rel="icon" type="image/png" sizes="256x256" href="/favicon-256.png" />
-		<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
-		<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
-		<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
-		<link rel="apple-touch-icon" sizes="512x512" href="/favicon-512.png" />
-		<link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png" />
-
-		<!-- JSON-LD Structured Data — tells Google this is a person's portfolio -->
-		<script type="application/ld+json">
-		{
-			"@context": "https://schema.org",
-			"@type": "Person",
-			"name": "Keerthan Singhvi",
-			"url": "https://keerthansinghvi.in/",
-			"description": "Strategy, GTM, and product operator based in Bangalore. Chaos-to-clarity specialist.",
-			"email": "singhvikeerthan03@gmail.com",
-			"address": {
-				"@type": "PostalAddress",
-				"addressLocality": "Bangalore",
-				"addressCountry": "IN"
-			},
-			"alumniOf": {
-				"@type": "CollegeOrUniversity",
-				"name": "Christ University",
-				"location": "Bengaluru"
-			},
-			"knowsAbout": [
-				"Operations",
-				"Go-to-Market Strategy",
-				"Customer Success",
-				"Procurement",
-				"Product Management",
-				"Cross-functional Leadership",
-				"Financial Analysis"
-			],
-			"sameAs": [
-				"https://linkedin.com/in/keerthan-singhvi"
-			]
-		}
-		</script>
-
-		<!-- Google Search Console Verification -->
-		<meta name="google-site-verification" content="in4Z4-lgmnXz48EHid0echFbeif0f9TQmm4FXOJDG8E" />
-
-		<!-- Theme color for mobile browsers -->
-		<meta name="theme-color" content="#e8793b" />
-	</head>
-
-	<body>
-		<noscript>
-			<p>This site has moved to <a href="https://keerthansinghvi.in/">keerthansinghvi.in</a>.</p>
-		</noscript>
-
-		<div id="root"></div>
-		<script type="module" src="/src/web/main.tsx"></script>
-	</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Keerthan Singhvi’s portfolio has moved</title>
+    <meta name="robots" content="noindex" />
+    <meta name="google-site-verification" content="in4Z4-lgmnXz48EHid0echFbeif0f9TQmm4FXOJDG8E" />
+    <link rel="canonical" href="https://keerthansinghvi.in/" />
+    <meta property="og:url" content="https://keerthansinghvi.in/" />
+    <meta property="og:image" content="https://keerthansinghvi.in/opengraph-image.jpg" />
+    <meta name="twitter:image" content="https://keerthansinghvi.in/opengraph-image.jpg" />
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"WebPage","url":"https://keerthansinghvi.in/"}
+    </script>
+    <script>
+      // Static hosts may serve this file for every path, including /about.
+      const path = location.pathname.replace(/\/+$/, "") === "/about" ? "/about" : "/";
+      location.replace("https://keerthansinghvi.in" + path + location.search + location.hash);
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url=https://keerthansinghvi.in/" /></noscript>
+  </head>
+  <body>
+    <p>Keerthan Singhvi’s portfolio has moved to <a href="https://keerthansinghvi.in/">keerthansinghvi.in</a>.</p>
+  </body>
 </html>

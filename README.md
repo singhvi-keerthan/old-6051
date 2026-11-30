@@ -1,4 +1,12 @@
-# Website
+# Retired portfolio
+
+The public destination is [keerthansinghvi.in](https://keerthansinghvi.in/). The old Runable hostname is recorded in `website.config.json`.
+
+- **Server hosting:** Run `bun install --frozen-lockfile`, then `bun start`. The server listens on `PORT` (default: the port in `website.config.json`) and shares the Worker's redirect handler. Both return HTTP 301, preserve the query string, map `/about` and `/about/` to the new About page, and send other paths to the new homepage.
+- **Static hosting:** Run `bun run build` and serve `dist/client`. Use directory indexes for `/about/`. The HTML redirects in the browser. JavaScript preserves query strings and fragments. With JavaScript disabled, each page links and refreshes to its fixed destination.
+- **Production check:** After publishing to the existing Runable hostname, run `curl -sS -D - -o /dev/null 'https://rare-catapult280.runable.site/about?ref=old'`. A server deployment should return `301` with `Location: https://keerthansinghvi.in/about?ref=old`.
+
+## Original project
 
 React + Vite + Hono + Tailwind + Cloudflare Workers
 
